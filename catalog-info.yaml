@@ -1,0 +1,12 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: "dev-exp-demo"
+  description: "dev experience documentation"
+  annotations:
+    github.com/project-slug: pardhu100/dev-exp-demo-docs
+    backstage.io/techdocs-ref: dir:.
+spec:
+  type: documentation
+  lifecycle: experimental
+  owner: "group:default/fawkes-owner-non-prod-bay-devexpaut-demo1-temp"

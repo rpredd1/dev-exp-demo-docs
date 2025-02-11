@@ -1,0 +1,78 @@
+title: "Decision Record - [TITLE]"
+labels: ["decision record", "agreement", "new"]
+
+body:
+- type: textarea
+  id: context-scope
+  attributes:
+    label: Context / Scope
+    description: "Context information and scope that influences the decision like feature name and description"
+  validations:
+    required: true
+- type: textarea
+  id: members
+  attributes:
+    label: Key Members
+    description: "Identify who does what"
+  validations:
+    required: true
+- type: textarea
+  id: proposal
+  attributes:
+    label: Proposal
+    description: "Implementation details with concrete steps that is included in the decision"
+  validations:
+    required: true
+- type: textarea
+  id: concepts
+  attributes:
+    label: High-Level Concepts
+    description: "Architecture diagrams or process diagrams that illustrate what is being built"
+- type: textarea
+  id: trade-offs
+  attributes:
+    label: Trade-offs / Compromises
+    description: "What are the situational decisions being made that involves diminishing or losing on something?"
+- type: textarea
+  id: risks
+  attributes:
+    label: Risks
+    description: "Is there any uncertainty about the effects / implications of the tradeoffs that can be foreseen?"
+- type: textarea
+  id: communication
+  attributes:
+    label: Communication Channels
+    description: "List how the teams will communicate"
+- type: textarea
+  id: sla
+  attributes:
+    label: Service Level Agreements (SLA)
+    description: "Outline the level of service between the maintainers and the contributors"
+  validations:
+    required: true
+- type: textarea
+  id: warranty
+  attributes:
+    label: Warranty
+    description: "What time period will the contributors offer support? (Ex: 30 days)"
+  validations:
+    required: true
+- type: textarea
+  id: meeting-cadence
+  attributes:
+    label: Meeting Cadence
+    description: "List the needed meetings and their cadence"
+  validations:
+    required: true
+- type: textarea
+  id: security-privacy-compliance
+  attributes:
+    label: Security / Privacy / Compliance
+    description: "List any security / privacy / compliance considerations for the feature (if any)"
+  validations:
+    required: true
+- type: textarea
+  id: additional-agreements
+  attributes:
+    label: Additional Agreements
+    description: "Any other agreements that have not been captured?"

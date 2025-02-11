@@ -1,0 +1,13 @@
+site_name: "dev-exp-demo"
+site_description: "dev experience documentation"
+repo_url: https://github.com/pardhu100/dev-exp-demo-docs
+edit_uri: edit/main/docs
+
+nav:
+  - Introduction: index.md
+  - Agreements: agreements.md
+  - Contributors: contributors.md
+  - Contributing: contributing.md
+
+plugins:
+  - techdocs-core
