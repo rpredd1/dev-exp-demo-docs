@@ -11,7 +11,7 @@
 			"enableNonRootDocker": "true",
 			"moby": "false"
 		},
-		"ghcr.io/devcontainers/features/node:1": {}
+		"ghcr.io/devcontainers/features/node:2": {}
 	},
 
 	// https://github.com/microsoft/vscode-dev-containers/issues/727
